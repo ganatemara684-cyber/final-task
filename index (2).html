@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>تقرير لغة CSS</title>
+    <style>
+        body { color: rgb(13, 14, 14);
+            background-color: rgb(129, 129, 167);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            margin: 24px;
+        }
+        img {max-width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <h1>تقرير عن لغة CSS وتنسيق صفحات الويب</h1>
+    <p>إعداد الطالبة: <strong>جنات عماد الدين محمد رزق عمارة</strong></p>
+    <p>السكشن: <strong>40</strong> | المجموعة: <strong>ب</strong></p>
+    <p>الرقم الجامعي: <strong>2500363</strong></p>
+
+    <hr>
+
+    <h2>المقدمة</h2>
+    <p>تستخدم لغة CSS في تنسيق وتصميم صفحات الويب.</p>
+
+    <img src="image.jpg" alt="صورة توضيحية" width="400">
+
+    <h2>عرض الموضوع</h2>
+    <p>تشرح تفاصيل لغة CSS وكيفية استخدامها.</p>
+
+    <h2>المراجع</h2>
+    <ul>
+        <li><a href="https://www.youtube.com" target="_blank">شروحات عبد الرحمن جمال
+          </a></li>
+    </ul>
+    <button id="welcomebtn"> مرحب</button>
+    <p id="msg"></p>
+    <script>
+      const btn=  document.getElementById ("welcomebtn")
+      const msg= document.getElementById("msg")
+      btn.onclick= function (){msg.textContent="اهلا وسهلا بكم"};
+    </script>
+</body>
+</html>
